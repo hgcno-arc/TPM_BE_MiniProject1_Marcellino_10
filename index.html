@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindIt</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>FindIt</h1>
+
+        <div class="content">
+            <div class="form-section">
+                <h2>Submit a Report</h2>
+
+                <form id="form">
+                    <input type="hidden" id="id">
+
+                    <label for="name">Item Name</label>
+                    <input type="text" id="name" placeholder="Enter item name">
+
+                    <label>Report Type</label>
+                    <div class="radio-group">
+                        <input type="radio" id="lost" name="reportType" value="Lost">
+                        <label for="lost">Lost</label>
+
+                        <input type="radio" id="found" name="reportType" value="Found">
+                        <label for="found">Found</label>
+                    </div>
+
+                    <label for="category">Category</label>
+                    <select id="category">
+                        <option value="">Select Category</option>
+                        <option value="Electronics">Electronics</option>
+                        <option value="Accessories">Accessories</option>
+                        <option value="Documents">Documents</option>
+                        <option value="Clothing">Clothing</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <label for="location">Location</label>
+                    <input type="text" id="location" placeholder="Where was it lost or found?">
+
+                    <label for="date">Date</label>
+                    <input type="date" id="date">
+
+                    <label for="description">Description</label>
+                    <textarea id="description" placeholder="Describe the item..."></textarea>
+
+                    <label for="contact">Contact Information</label>
+                    <input type="text" id="contact" placeholder="Email or phone number">
+
+                    <p id="message"></p>
+
+                    <button type="submit" id="submit">Submit Report</button>
+                    <button type="reset">Reset</button>
+                </form>
+            </div>
+
+            <div class="list-section">
+                <h2>Reported Items</h2>
+                <input type="text" id="search" placeholder="Search item...">
+                <div id="list"></div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="src/app.js"></script>
+</body>
+</html>
